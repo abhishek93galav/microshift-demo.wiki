@@ -57,7 +57,7 @@ Configure LVM
 Create a file for configuring lvm based permanent storage for microshift. Copy from
 
 
-https://github.com/abhishek93galav/microshift/blob/main/lvmd.yaml
+https://github.com/abhishek93galav/microshift-demo/blob/main/lvmd.yaml
 
 [student@servera ~]$ sudo vi /etc/microshift/lvmd.yaml
 
