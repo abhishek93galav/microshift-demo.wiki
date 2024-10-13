@@ -12,7 +12,7 @@ STEP-3 Ensure that you are in test100 project/namespace.
 
 STEP-4 Create a test1 deployment resource.
 
-[student@servera ~]$ oc create deployment test1 --image quay.io/anandpavithran/infosys:2.0
+[student@servera ~]$ oc create deployment test1 --image quay.io/abhishek_galav/customweb-img:v1.0
 
 STEP-5 List resources created.
 
