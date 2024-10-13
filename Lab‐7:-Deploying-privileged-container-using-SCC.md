@@ -12,7 +12,7 @@ STEP-3 Ensure that you are in test500 project/namespace.
 
 STEP-4 Create a test5 deployment resource.
 
-[student@servera ~]$ oc create deployment test5 --image quay.io/anandpavithran/infosys:no
+[student@servera ~]$ oc create deployment test5 --image docker.io/library/httpd
 
 STEP-5 Watch the resources created. It will show errors.
 
@@ -32,7 +32,7 @@ STEP-7 Take the backup of namespace test500 for comparing and delete the namespa
 
 [student@servera ~]$ oc delete namepspace test500
 
-STEP-8 Create namespace test500 and switch to test500.Download the file from https://github.com/anandpavithran/microshift/blob/main/test500-project.yaml
+STEP-8 Create namespace test500 and switch to test500.Download the file from https://github.com/abhishek93galav/microshift-demo/blob/main/test500-project.yaml
 
 [student@servera ~]$ oc apply -f test500-project.yaml
 
@@ -44,7 +44,7 @@ STEP-9 Set the SCC to run with anyuid in test500 project and deploy the applicat
 [student@servera ~]$ oc adm policy add-scc-to-user anyuid -z default -n test500
 
 
-[student@servera ~]$ oc create deployment test5 --image quay.io/anandpavithran/infosys:no
+[student@servera ~]$ oc create deployment test5 --image docker.io/library/httpd
 
 
 [student@servera ~]$ oc describe pod test5-xxxx | grep scc
